@@ -127,7 +127,7 @@ Ticket Médio = DIVIDE([Total Vendas], [Nº Pedidos])
 ## 🚀 Como Reproduzir
 
 1. Faça o download ou clone este repositório
-2. Abra o arquivo `dashboard/dashboard_vendas.pbix` no **Power BI Desktop**
+2. Abra o arquivo `dashboard/ProjetoDashboard.pbix` no **Power BI Desktop**
 3. Se necessário, atualize o caminho da fonte de dados em **Transformar Dados → Configurações da Fonte de Dados**
 4. Clique em **Atualizar** para recarregar os dados
 
